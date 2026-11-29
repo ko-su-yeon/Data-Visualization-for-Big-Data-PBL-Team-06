@@ -15,10 +15,13 @@ GLP-1 계열 의약품의 이상사례 신고에서 자주 보고되는 반응�
 | `visualization/` | 분석 결과 시각화, 인터랙티브 대시보드 및 학회 발표자료 |
 | `README.md` | 연구 소개 및 분석 재현 방법 |
 
-주요 연구 파일
-- 원본 데이터셋
-- 전체 연구 코드
-- 인터랙티브 대시보드
+### 주요 연구 파일
+
+- [원본 데이터셋](data/adverse_events.xlsx)
+- [전체 연구 코드](code/GLP1_PBL_All_in_One.ipynb)
+- [인터랙티브 대시보드](visualization/GLP1_Interactive_Dashboard.html)
+- [전체 분석 결과 및 시각화 산출물](visualization/GLP1_PBL_Results.zip)
+- [학회 발표자료](visualization/6%EC%A1%B0%20PPT.pdf)
 
 <br>
 
