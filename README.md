@@ -24,6 +24,12 @@ GLP-1 계열 의약품의 활용 범위가 확대됨에 따라 이상사례 신�
 - 반응명 및 반응 수의 추가에 따른 중대 신고 분류 성능 비교
 - 인터랙티브 대시보드를 활용한 연구 결과의 시각화 및 탐색 환경 제공
 
+<br>
+
+---
+
+<br>
+
 ## 2. 저장소 구성 (Repository Structure)
 
 ```text
@@ -53,6 +59,12 @@ Data-Visualization-for-Big-Data-PBL-Team-06/
 | [`GLP1_Interactive_Dashboard.html`](./visualization/GLP1_Interactive_Dashboard.html) | 조건별 이상사례 신고 현황 탐색을 위한 인터랙티브 대시보드 |
 | [`GLP1_PBL_Results.zip`](./visualization/GLP1_PBL_Results.zip) | 분석표 및 시각화 산출물 |
 | [`6조 PPT.pdf`](./visualization/6%EC%A1%B0%20PPT.pdf) | 학회 발표자료 |
+
+<br>
+
+---
+
+<br>
 
 ## 3. 데이터셋 (Dataset)
 
@@ -86,6 +98,12 @@ Data-Visualization-for-Big-Data-PBL-Team-06/
 - **중대 신고 여부:** 원자료에 기록된 `serious` 변수를 기준으로 정의한다.
 
 본 연구에서 산출한 신고 건수와 중대 신고 비율은 수집된 신고 자료에 대한 기술통계이며, 실제 의약품 투약자의 이상반응 발생률을 의미하지 않는다.
+
+<br>
+
+---
+
+<br>
 
 ## 4. 연구 방법론 (Methodology)
 
@@ -141,6 +159,12 @@ Data-Visualization-for-Big-Data-PBL-Team-06/
 
 Model A와 Model B의 성능을 비교하여 반응명 및 반응 수의 추가가 기록된 중대 신고 여부의 분류 성능에 미치는 영향을 분석하였다.
 
+<br>
+
+---
+
+<br>
+
 ## 5. 연구 결과 (Results)
 
 ### 5.1. 주요 반응별 신고 빈도 및 중대 신고 비율
@@ -193,6 +217,12 @@ Model B는 반응 코딩이 완료된 신고 자료를 대상으로 하는 회�
 - [Visualization Directory](./visualization/)
 - [Research Notebook](./code/GLP1_PBL_All_in_One.ipynb)
 
+<br>
+
+---
+
+<br>
+
 ## 6. 인터랙티브 대시보드 (Interactive Dashboard)
 
 연구 결과에 대한 접근성을 높이고, 사용자 조건에 따른 이상사례 신고 특성을 탐색할 수 있도록 인터랙티브 대시보드를 구현하였다.
@@ -229,6 +259,12 @@ Model B는 반응 코딩이 완료된 신고 자료를 대상으로 하는 회�
 | 중대 신고 비율 | 33.9% |
 
 동일한 분석 조건에서 대시보드 집계 결과와 연구 결과의 일관성을 확인할 수 있다.
+
+<br>
+
+---
+
+<br>
 
 ## 7. 실행 방법 및 재현성 (Usage & Reproducibility)
 
@@ -312,6 +348,12 @@ Runtime → Run all
 - [Analysis and Visualization Results](./visualization/GLP1_PBL_Results.zip)
 - [Conference Presentation](./visualization/6%EC%A1%B0%20PPT.pdf)
 
+<br>
+
+---
+
+<br>
+
 ## 8. 연구 성과 및 한계 (Research Contributions & Limitations)
 
 ### 8.1. 연구의 기여 (Contributions)
@@ -329,6 +371,12 @@ Runtime → Run all
 - 성분별·국가별 중대 신고 비율의 차이를 의약품의 상대적 안전성이나 인과관계로 해석할 수 없다.
 - 관측 기간의 첫해와 마지막 해는 불완전한 연도이므로 연도별 신고 건수 비교 시 주의가 필요하다.
 - Model B는 반응 코딩이 완료된 신고 자료를 대상으로 하는 회고적 분류 모델이며, 환자의 미래 임상적 중증도를 예측하는 모델이 아니다.
+
+<br>
+
+---
+
+<br>
 
 ## 9. 논문 및 학회 발표 (Paper & Conference Presentation)
 
@@ -355,6 +403,12 @@ Department of Data Science, Duksung Women's University
 - [Analysis and Visualization Results](./visualization/GLP1_PBL_Results.zip)
 - [Interactive Dashboard](./visualization/GLP1_Interactive_Dashboard.html)
 
+<br>
+
+---
+
+<br>
+
 ## 10. 연구진 및 기여 (Authors & Contributions)
 
 | 연구진 | 담당 연구 내용 |
@@ -362,6 +416,12 @@ Department of Data Science, Duksung Women's University
 | 김서연 | 의약품 성분별 신고 분포, 연도별 신고 추이, 성분·연도별 신고 분포 및 국가별 신고 현황 분석 |
 | 고수연 | 성분·성별·연령대별 중대 신고 비율, 주요 반응별 신고 빈도 및 중대 신고 비율 분석 |
 | 공동 연구 | 중대 신고 분류 모델 평가, 분석 및 시각화 결과 통합, 논문 작성 |
+
+<br>
+
+---
+
+<br>
 
 ## 11. 참고자료 (References)
 
