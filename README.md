@@ -481,26 +481,12 @@ Runtime → Run all
 
 ## 9. 논문 및 학회 발표 (Paper & Conference Presentation)
 
-본 연구의 탐색적 데이터 분석 및 머신러닝 실험 결과를 바탕으로 학술대회 논문과 학회 발표자료를 작성하였다.
+본 연구의 분석 및 실험 결과를 바탕으로 학술대회 논문과 발표자료를 작성하였다.
 
-연구 결과를 학술적 성과로 체계화하고, 데이터와 분석 코드 및 시각화 산출물을 공개함으로써 연구 결과의 검토와 재현을 지원한다.
-
-### 논문 제목 (Paper Title)
-
-**GLP-1 계열 의약품의 이상사례 신고 패턴 분석 및 반응명 정보에 따른 중대 신고 분류 성능 비교**
-
-### 학회 발표자료 (Conference Presentation)
-
-학회 발표자료에는 연구 배경 및 목적, 데이터 전처리, 탐색적 데이터 분석, 머신러닝 분류 실험 및 인터랙티브 대시보드 구현 결과를 포함하였다.
-
-- [Conference Presentation (PDF)](./visualization/6%EC%A1%B0%20PPT.pdf)
-
-### 관련 연구 자료 (Research Materials)
-
-- [Original Dataset](./data/adverse_events.xlsx)
-- [Research Notebook](./code/GLP1_PBL_All_in_One.ipynb)
-- [Analysis and Visualization Results](./visualization/GLP1_PBL_Results.zip)
-- [Interactive Dashboard](./visualization/GLP1_Interactive_Dashboard.html)
+- **논문 제목:** GLP-1 계열 의약품의 이상사례 신고 패턴 분석 및 반응명 정보에 따른 중대 신고 분류 성능 비교
+- **학술대회:** 한국디지털산업학회 2026 추계학술대회
+- **발표 예정일:** 2026년 12월 12일
+- **발표자료:** [Conference Presentation (PDF)](./visualization/6%EC%A1%B0%20PPT.pdf)
 
 <br>
 
