@@ -514,18 +514,8 @@ Department of Data Science, Duksung Women's University
 
 ## 11. 참고자료 (References)
 
-### Dataset
-
-- devtayyabsajjad. *GLP-1 Weight Loss Drugs Master Dataset 2017-2026*. Kaggle.
-  - https://www.kaggle.com/datasets/devtayyabsajjad/glp-1-weight-loss-drugs-master-dataset-2017-2026
-
-### FDA References
-
-- U.S. Food and Drug Administration (FDA). Drug Adverse Event Reports.
+- U.S. Food and Drug Administration, *Drug Adverse Event Overview*, openFDA.
   - https://open.fda.gov/apis/drug/event/
 
-- U.S. Food and Drug Administration (FDA). Drug Adverse Event Field Reference.
-  - https://open.fda.gov/fields/drugevent_reference.pdf
-
-- U.S. Food and Drug Administration (FDA). Reference for Interpretation of Adverse Event Reporting Data.
-  - https://www.fda.gov/media/165667/download
+- sumedh1507, *GLP-1 Weight Loss Drugs Insights*, Kaggle.
+  - https://www.kaggle.com/code/sumedh1507/glp-1-weight-loss-drugs-insights
